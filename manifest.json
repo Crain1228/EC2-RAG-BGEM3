@@ -1,0 +1,101 @@
+{
+  "created_at_utc": "2026-12-02T09:58:45.779648+00:00",
+  "tenant_id": "customer-a",
+  "app_id": "knowledge-app",
+  "embedding_provider": "Ollama",
+  "embedding_api": "/api/embed",
+  "model": "bge-m3",
+  "model_resolved_name": "bge-m3:latest",
+  "model_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+  "expected_dimensions": 1024,
+  "vector_type": "dense",
+  "chunking": {
+    "method": "character-based with boundary preference",
+    "chunk_size_chars": 1000,
+    "chunk_overlap_chars": 150
+  },
+  "batch_size": 8,
+  "document_count": 13,
+  "chunk_count": 357,
+  "files": [
+    {
+      "source_file": "01_test_cns.pdf",
+      "doc_id": "14f9e5f6d896d792dfa8d49a",
+      "chunks": 4,
+      "document_sha256": "576833a9d08c50456a2af818550dae7ce4b6008ac6cb5faf263e0223a1be7996"
+    },
+    {
+      "source_file": "01_test_cnt.pdf",
+      "doc_id": "c6a0e4a3cbf087caa6044b43",
+      "chunks": 4,
+      "document_sha256": "a676372accecbe5bb2b9ead966f0b8b0ca7ab5c112c8383143260a576de263ff"
+    },
+    {
+      "source_file": "01_test_en.pdf",
+      "doc_id": "446521e2422b45a9ec25d4e0",
+      "chunks": 6,
+      "document_sha256": "7970c7dbf5b005aec0ceb04622087fa644a006924d148d7ed8cf2a52daa945fa"
+    },
+    {
+      "source_file": "01_test_th.pdf",
+      "doc_id": "675a527c8bee59a1deb9c58b",
+      "chunks": 6,
+      "document_sha256": "64a097e775ff45da657dabe13349ded6e1c3eb15962d2634df82bf7f9b3027a1"
+    },
+    {
+      "source_file": "01_test_vn.pdf",
+      "doc_id": "637ee5eacd7bb0b753bbcb7f",
+      "chunks": 6,
+      "document_sha256": "66deef739444bf1f2909be6f961866c941f0ac7744aa96af194843334f9402e7"
+    },
+    {
+      "source_file": "AI test_v1.1.docx",
+      "doc_id": "d598b3200b4184e169da85ff",
+      "chunks": 2,
+      "document_sha256": "e599e0efa28327c75ad1a625963ed88fce94faca858500569940f9761ae97e0b"
+    },
+    {
+      "source_file": "Product code for AI test .xlsx",
+      "doc_id": "f5952e72b14877abdd6b3825",
+      "chunks": 34,
+      "document_sha256": "5b51e5cac8bfa9ff7a07acea92f2cd9d067bd3c3090a6c71cd12df0b9713fee5"
+    },
+    {
+      "source_file": "Standard Note_20260622.xlsx",
+      "doc_id": "22e52ef486043f615b58e8b7",
+      "chunks": 290,
+      "document_sha256": "5f8f9cc0b20c0cecdfe95428507087f155401f5050fb04e5c7eca98e81b71720"
+    },
+    {
+      "source_file": "test_chs.md",
+      "doc_id": "93178ac9e00dcc1bc9aa22b4",
+      "chunks": 1,
+      "document_sha256": "789e3eb50a97708984e6e22b413a8feca9c5d8231c4919c864de49be59f0fb6b"
+    },
+    {
+      "source_file": "test_cht.md",
+      "doc_id": "2b373e00ac58ad0cdf6f837f",
+      "chunks": 1,
+      "document_sha256": "a7387f3dc833e655d2d02e72eaf645f44de588e7dea2d51d65da5fbd14522466"
+    },
+    {
+      "source_file": "test_en.md",
+      "doc_id": "bc5ba1ce24a768cb41de423c",
+      "chunks": 1,
+      "document_sha256": "7ff81ecd5b974323174406de3bc7b2e1ea3ae264287aed41fae574849de4ae67"
+    },
+    {
+      "source_file": "test_th.md",
+      "doc_id": "bd58dc71f8d63618c6dafb16",
+      "chunks": 1,
+      "document_sha256": "9dd9125581f14f3a5770296a5a418f9302a014a33c9517c6c59ab99a41e9ad57"
+    },
+    {
+      "source_file": "test_vn.md",
+      "doc_id": "24eb8aaf0c765222139d71c8",
+      "chunks": 1,
+      "document_sha256": "1995759f39c38c97ecda2645ca2200185954fbdbc4cf56649fd8ece60008be48"
+    }
+  ],
+  "output_file": "output/chunks.jsonl"
+}
