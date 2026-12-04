@@ -1,0 +1,21 @@
+[Unit]
+Description=Private RAG retriever
+Wants=network-online.target
+After=network-online.target ollama.service
+
+[Service]
+User=rag-svc
+Group=rag-svc
+WorkingDirectory=/opt/rag-chatbot
+EnvironmentFile=/etc/rag-chatbot/retriever.env
+ExecStart=/opt/rag-chatbot/.venv/bin/gunicorn --workers 1 --threads 2 --timeout 20 --bind ${RETRIEVER_BIND} --certfile /etc/rag-chatbot/retriever.crt --keyfile /etc/rag-chatbot/retriever.key retriever:app
+Restart=on-failure
+RestartSec=3s
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
